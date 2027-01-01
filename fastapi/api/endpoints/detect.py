@@ -1,7 +1,7 @@
 from fastapi import APIRouter
-from service.core.logic.inference_onnx import sentiment_analyzer
-from service.core.schemas.input import APIInput
-from service.core.schemas.output import APIOutput
+from core.logic.inference_onnx import sentiment_analyzer
+from core.schemas.input import APIInput
+from core.schemas.output import APIOutput
 
 sentiment_router = APIRouter()
 
