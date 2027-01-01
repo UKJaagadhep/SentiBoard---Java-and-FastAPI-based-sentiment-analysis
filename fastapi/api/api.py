@@ -1,6 +1,6 @@
 from fastapi import APIRouter
-from service.api.endpoints.detect import sentiment_router
-from service.api.endpoints.test import test_router
+from .endpoints.detect import sentiment_router
+from .endpoints.test import test_router
 
 main_router = APIRouter()
 
